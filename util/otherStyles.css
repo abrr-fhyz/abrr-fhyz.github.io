@@ -192,6 +192,22 @@
         transform: translateX(5px);
     }
 
+    .publication-source {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        padding: 0.35rem 0.8rem;
+        border: 1px solid rgba(4, 56, 10, 0.232);
+        border-radius: 20px;
+        background: rgba(77, 200, 245, 0.245);
+        color: #120236;
+        font-size: 0.2rem;
+        font-weight: 600;
+        white-space: nowrap;
+        letter-spacing: 0.02em;
+    }
+
     /* Writing Project Cards
        (formerly code-project cards — links now point to
        newspapers/outlets rather than GitHub/live demos) */
