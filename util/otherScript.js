@@ -23,7 +23,7 @@ if (personalBtn2) {
     });
 }
 
-const lastUpdated = "November 2026";
+const lastUpdated = "December 2026";
 
 document.getElementById("footer-placeholder").innerHTML = `
 <footer class="bg-dark text-white text-center py-4">
