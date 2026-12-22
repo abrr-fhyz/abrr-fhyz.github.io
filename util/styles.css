@@ -374,6 +374,7 @@
 
     .publication-image-wrapper {
         display: inline-block;
+        width: fit-content;
         max-width: 100%;
         border: 2px solid #691ee2bd;
         border-radius: 9px;
@@ -627,8 +628,8 @@
     }
 
     .publication-image-expanded {
-        height: 190px;
-        margin-top: 1rem;
+        height: auto;
+        width: auto;
     }
 }
 

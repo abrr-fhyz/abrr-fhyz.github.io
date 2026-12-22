@@ -6,7 +6,7 @@
 
 const scale = 0.8; 
 const damping = 0.96;
-const cellSize = 10;
+const cellSize = 15;
 const fps = 90;
 const thickness = 0.03;
 const upperIntensity = 0.6;
